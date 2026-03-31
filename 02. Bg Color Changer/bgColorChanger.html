@@ -1,20 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Background Color Changer</title>
-</head>
-<body>
-<h1>Background Color Changer</h1>
-<div id="parent">
-    <button id="red" style="background-color:red;">Red</button>
-    <button id="green" style="background-color:green;">Green</button>
-    <button id="blue" style="background-color:blue;">Blue</button>
-    <button id="yellow" style="background-color:orange;">Orange</button>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
 
-</div>
+    <div class="flash" id="flash"></div>
 
-<script src="bgColorChanger.js"></script>
-</body>
+    <div class="container">
+      <header>
+        <p class="label">Interactive Experience</p>
+        <h1>Pick a Hue</h1>
+        <p id="active-label">Choose a colour below</p>
+      </header>
+
+      <div id="parent">
+        <button class="color-btn" id="red">
+          <span class="btn-name">Red</span>
+        </button>
+        <button class="color-btn" id="green">
+          <span class="btn-name">Green</span>
+        </button>
+        <button class="color-btn" id="blue">
+          <span class="btn-name">Blue</span>
+        </button>
+        <button class="color-btn" id="orange">
+          <span class="btn-name">Orange</span>
+        </button>
+        <button class="color-btn" id="purple">
+          <span class="btn-name">Purple</span>
+        </button>
+        <button class="color-btn" id="pink">
+          <span class="btn-name">Pink</span>
+        </button>
+        <button class="color-btn" id="teal">
+          <span class="btn-name">Teal</span>
+        </button>
+        <button class="color-btn" id="yellow">
+          <span class="btn-name">Yellow</span>
+        </button>
+      </div>
+
+      <button id="random-btn">
+        <span class="dice-icon">🎲</span>
+        <span>Surprise Me</span>
+      </button>
+      <div id="hex-label">— — —</div>
+
+      <footer>Click any swatch · or roll the dice</footer>
+    </div>
+
+    <script src="bgColorChanger.js"></script>
+  </body>
 </html>
